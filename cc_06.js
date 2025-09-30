@@ -34,8 +34,8 @@ class Company {
     }
 
     listEmployees() {
-        for (let employee in this.employees) {
-            console.log(this.employees[employee].describe());
+        for (let employee of this.employees) {
+            console.log(employee.describe());
         }
     }
 }
