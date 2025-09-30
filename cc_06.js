@@ -25,7 +25,7 @@ class Manager extends Employee {
 
 // Company Class
 class Company {
-    constructor(employees) {
+    constructor(employees = []) {
         this.employees = employees;
     }
 
@@ -46,7 +46,7 @@ let Jordan = new Employee("Michael Jordan", "Sales");
 let Babushka = new Manager("Babushka", "Sales", 3);
 
 // Initialize company object and add employees using company method
-const company = new Company([]);
+const company = new Company();
 company.addEmployee(Mark);
 company.addEmployee(Jordan);
 company.addEmployee(Babushka);
